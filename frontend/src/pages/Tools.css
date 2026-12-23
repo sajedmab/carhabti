@@ -1,0 +1,14 @@
+.tool{max-width:1000px;margin:0 auto;padding:40px 24px}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px;align-items:start;margin-top:24px}
+.tool-check{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--border);cursor:pointer}
+.tool-card{background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:16px;margin-bottom:12px}
+.tool-card h3{margin:4px 0}.level-2{border-left:4px solid var(--danger)}.level-1{border-left:4px solid var(--warning)}.level-0{border-left:4px solid var(--success)}
+.tool-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tool-tabs button{padding:8px 18px;border-radius:8px;background:var(--bg-muted);color:var(--text)}
+.tool-tabs button[aria-pressed=true]{background:#f2b23a;color:#0e1c26;font-weight:700}
+.tool-svg{width:100%;max-width:420px}
+.tool-svg rect{fill:var(--bg-card);stroke:var(--primary);stroke-width:2;cursor:pointer}
+.tool-svg .on rect,.tool-svg g:focus-visible rect{stroke:#f2b23a;stroke-width:4}
+.tool-svg text{fill:var(--text);text-anchor:middle;font-weight:600;pointer-events:none}
+.tool-svg .wire{fill:none;stroke:var(--text-muted);stroke-width:2}.tool-svg marker path{fill:var(--text-muted)}
+.model-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}.model-photo{height:180px;margin-bottom:8px}

@@ -1,0 +1,28 @@
+# Logs
+*.log
+backend/*.log
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+*.suo
+*.user
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend temporary files
+backend/target/surefire-reports/
+backend/target/maven-status/
+
+# Java compiled files
+*.class
+
+# Maven build output
+backend/target/
+
+# Environment variables and secrets
+.env
+.env.*
